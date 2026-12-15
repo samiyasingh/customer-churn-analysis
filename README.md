@@ -246,7 +246,7 @@ The interactive Power BI dashboard provides an overview of customer behaviour, i
 
 ### Dashboard Preview
 
-![Customer Churn & Retention Dashboard](screenshots/customer_churn_dashboard.png)
+![Customer Churn & Retention Dashboard](customer_churn_dashboard.png)
 
 ### Dashboard Highlights
 
