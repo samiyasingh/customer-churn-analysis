@@ -96,6 +96,18 @@ The cleaned dataset was then used for exploratory data analysis, customer segmen
 
 **Note:** Negative-quantity transactions can represent cancellations or returns. They were excluded from this positive-sales analysis rather than treated as ordinary purchases.
 
+### Dataset Access
+
+The original dataset is available from the [UCI Machine Learning Repository – Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail).
+
+Due to file-size limitations, the processed analysis dataset (`online_retail_analysis.csv`) is not included in this GitHub repository.
+
+To reproduce the analysis:
+1. Download the original Online Retail dataset from UCI.
+2. Run the Jupyter Notebook in the `notebooks/` folder.
+3. Follow the data cleaning and preparation steps to generate the processed dataset.
+4. Use the resulting CSV for SQL analysis and Power BI.
+
 ## 5. Analysis Methodology
 
 The project uses customer-level analysis to understand purchasing behaviour, measure inactivity and identify customer segments that may require retention efforts.
